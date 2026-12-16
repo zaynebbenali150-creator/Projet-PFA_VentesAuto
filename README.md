@@ -145,9 +145,7 @@ ID,Prix,Quantite,Remise
 ---
 
 ## 👩‍💻 AUTEURS
-- Loujain Dorai
-- Oumaima Hannachi
-- Mariem Gharsallah
+- BENALI ZAYNEB
 
 ---
 
